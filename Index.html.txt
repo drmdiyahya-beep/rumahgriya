@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Listing Rumah | Properti</title>
+  <style>
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f4f6f8}
+    header{background:#1f2937;color:#fff;padding:20px}
+    header h1{margin:0}
+    .container{max-width:1200px;margin:auto;padding:20px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px}
+    .card{background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 4px 10px rgba(0,0,0,.1)}
+    .card img{width:100%;height:180px;object-fit:cover}
+    .card-body{padding:15px}
+    .price{color:#16a34a;font-weight:bold;font-size:18px}
+    .btn{display:inline-block;padding:10px 14px;background:#2563eb;color:#fff;text-decoration:none;border-radius:6px;font-size:14px;margin-top:8px}
+    .btn-wa{background:#22c55e}
+    .btn-wa:hover{background:#16a34a}
+    footer{margin-top:40px;background:#1f2937;color:#fff;text-align:center;padding:15px}
+    .detail{background:#fff;border-radius:10px;padding:20px;box-shadow:0 4px 10px rgba(0,0,0,.1)}
+    iframe{width:100%;height:300px;border:0;border-radius:8px}
+    .admin{background:#fff;padding:20px;border-radius:10px;margin-top:40px}
+    .admin input,.admin textarea{width:100%;padding:10px;margin-bottom:10px;border-radius:6px;border:1px solid #ddd}
+  </style>
+</head>
+<body>
+<header>
+  <h1>Listing Rumah</h1>
+  <p>Website Properti Profesional</p>
+</header>
+
+<div class="container">
+
+<!-- LISTING -->
+<h2>Daftar Rumah</h2>
+<div class="grid">
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994" />
+    <div class="card-body">
+      <div class="price">Rp 650.000.000</div>
+      <h3>Rumah Minimalis Modern</h3>
+      <p>Jakarta • 3 KT • 2 KM</p>
+      <a href="#detail" class="btn">Detail</a>
+      <a href="https://wa.me/6281234567890?text=Halo%20saya%20tertarik%20dengan%20Rumah%20Minimalis%20Modern" target="_blank" class="btn btn-wa">WhatsApp</a>
+    </div>
+  </div>
+</div>
+
+<!-- DETAIL RUMAH -->
+<h2 id="detail">Detail Rumah</h2>
+<div class="detail">
+  <h3>Rumah Minimalis Modern</h3>
+  <p>Harga: <b>Rp 650.000.000</b></p>
+  <p>Luas Bangunan: 90 m²</p>
+  <p>Luas Tanah: 120 m²</p>
+  <p>Lokasi: Jakarta Selatan</p>
+
+  <h4>Lokasi Google Maps</h4>
+  <iframe src="https://www.google.com/maps?q=jakarta%20selatan&output=embed"></iframe>
+
+  <br><br>
+  <a href="https://wa.me/6281234567890?text=Halo%20saya%20ingin%20survey%20Rumah%20Minimalis%20Modern" target="_blank" class="btn btn-wa">Hubungi via WhatsApp</a>
+</div>
+
+<!-- ADMIN INPUT -->
+<h2>Admin Input Rumah</h2>
+<div class="admin">
+  <p><b>Form ini contoh (frontend)</b></p>
+  <input type="text" placeholder="Nama Rumah">
+  <input type="text" placeholder="Harga">
+  <input type="text" placeholder="Lokasi">
+  <textarea placeholder="Deskripsi"></textarea>
+  <input type="text" placeholder="Link Google Maps">
+  <input type="text" placeholder="Nomor WhatsApp">
+  <button class="btn">Simpan (Dummy)</button>
+</div>
+
+</div>
+
+<footer>
+© 2025 Website Listing Rumah
+</footer>
+</body>
+</html>
